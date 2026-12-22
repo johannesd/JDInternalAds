@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name         = "JDInternalAds"
-  s.version      = "0.0.2"
+  s.version      = "0.0.3"
   s.summary      = "JDInternalAds"
   s.description  = <<-DESC
     JDCategories
@@ -16,7 +16,7 @@ Pod::Spec.new do |s|
     LICENSE
   }
   s.author       = { "Johannes Doerr" => "mail@johannesdoerr.de" }
-  s.source       = { :git => "https://github.com/johannesd/JDInternalAds.git" }
+  s.source       = { :git => "https://github.com/johannesd/JDInternalAds.git", :tag => "0.0.3" }
   s.platform     = :ios, '9.0'
   s.source_files  = '*.{h,m}'
 
@@ -25,4 +25,5 @@ Pod::Spec.new do |s|
 
   s.dependency 'JDSetFrame'
 
+  s.dependency 'BlocksKit'
 end

@@ -1,0 +1,4 @@
+module JDInternalAds {
+    umbrella "JDInternalAds"
+    export *
+}
