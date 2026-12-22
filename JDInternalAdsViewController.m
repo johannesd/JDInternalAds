@@ -370,7 +370,7 @@ static NSTimeInterval timeIntervalShowAdsAgain = 60 * 10;
                 NSArray *buttons = self.websiteURL != nil ? @[@"Website"] : nil;
                 [UIAlertView bk_showAlertViewWithTitle:@"The App Store is currently not available." message:@"" cancelButtonTitle:@"Ok" otherButtonTitles:buttons handler:^(UIAlertView *alertView, NSInteger buttonIndex) {
                     if (buttonIndex == 1) {
-                        [[UIApplication sharedApplication] openURL:self.websiteURL];
+                        [[UIApplication sharedApplication] openURL:self.websiteURL options:@{} completionHandler:nil];
                     }
                     [self dismissViewControllerAnimated:TRUE completion:nil];
                 }];
